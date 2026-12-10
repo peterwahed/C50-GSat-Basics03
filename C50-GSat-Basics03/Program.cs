@@ -13,7 +13,13 @@
             //Console.WriteLine(upperTitle);
             #endregion
 
-
+            #region Question02
+            //Declare two separate string variables, both set to the literal "Clean Code".Use ReferenceEquals()
+            //to check if they point to the same object in memory.
+            //string first = "clean code";
+            //string second = "clean code";
+            //Console.WriteLine(ReferenceEquals(first, second));
+            #endregion
         }
     }
 }
