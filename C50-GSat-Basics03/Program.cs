@@ -34,11 +34,11 @@ namespace C50_GSat_Basics03
             #region Question04
             //Using the StringBuilder from the question above, use Replace() to change "Book List" into "Library".
             //Print the result.
-            StringBuilder sb = new StringBuilder();
-            sb.Append("Book List");
-            sb.Append(" - Updated");
-            sb.Replace("Book List", "Library");
-            Console.WriteLine(sb);
+            //StringBuilder sb = new StringBuilder();
+            //sb.Append("Book List");
+            //sb.Append(" - Updated");
+            //sb.Replace("Book List", "Library");
+            //Console.WriteLine(sb);
 
 
             #endregion
