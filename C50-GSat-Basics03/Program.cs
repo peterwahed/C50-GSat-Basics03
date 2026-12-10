@@ -42,6 +42,13 @@ namespace C50_GSat_Basics03
 
 
             #endregion
+            #region Question05
+            //Given string title = "Clean Code"; and int pages = 464;, build the sentence "Book: Clean Code,
+            //Pages: 464" using the + operator.
+            //string title = "Clean Code";
+            //int pages = 464;
+            //Console.WriteLine("Book:" + title + ", pages:" + pages);
+            #endregion
         }
     }
 }
