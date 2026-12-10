@@ -1,4 +1,6 @@
-﻿using System.Text;
+﻿using System.Drawing;
+using System.Runtime.Intrinsics.X86;
+using System.Text;
 
 namespace C50_GSat_Basics03
 {
@@ -28,6 +30,17 @@ namespace C50_GSat_Basics03
             //sb.Append("Book List");
             //sb.Append(" - Updated");
             //Console.WriteLine(sb);
+            #endregion
+            #region Question04
+            //Using the StringBuilder from the question above, use Replace() to change "Book List" into "Library".
+            //Print the result.
+            StringBuilder sb = new StringBuilder();
+            sb.Append("Book List");
+            sb.Append(" - Updated");
+            sb.Replace("Book List", "Library");
+            Console.WriteLine(sb);
+
+
             #endregion
         }
     }
