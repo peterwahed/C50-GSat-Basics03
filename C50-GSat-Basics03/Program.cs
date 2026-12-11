@@ -139,7 +139,20 @@ namespace C50_GSat_Basics03
             //}
             //while (i < 3);
             #endregion
+            #region Question15
+            //Using the same books array, use a foreach loop to print every book title.
+            //string[] books= { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
+            //int i = 0;
+            //foreach (string book in books)
+            //{
 
+            //    Console.WriteLine(book);
+            //    Console.WriteLine($"{i + 1}.{books[i]}");
+            //    i++;
+
+            //}
+
+            #endregion
 
         }
     }
