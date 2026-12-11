@@ -151,9 +151,23 @@ namespace C50_GSat_Basics03
             //    i++;
 
             //}
-
             #endregion
+            #region Question16
+            //Using the same books array, loop through it and print each title, but stop completely(break) once
+            //you reach "Refactoring".
+            //string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
+      
+            //foreach (string book in books)
+            //{
+            //    if(book == "Refactoring")
+            //    {
+            //        break;
+            //    }
 
+            //    Console.WriteLine(book);
+
+            //}
+            #endregion
         }
     }
 }
