@@ -55,7 +55,12 @@ namespace C50_GSat_Basics03
             //int pages = 464;
             //Console.WriteLine($"Book:{title}, Pages:{pages}");
             #endregion
-
+            #region Question07
+            //Build the same sentence again, but using string.Format().
+            //string title = "Clean Code";
+            //int pages = 464;
+            //Console.WriteLine(string.Format("Book:{0}, Pages:{1}",title,pages));
+            #endregion
         }
     }
 }
