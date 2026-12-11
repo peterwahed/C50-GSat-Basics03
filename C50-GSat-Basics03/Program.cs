@@ -1,6 +1,7 @@
 ﻿using System.Drawing;
 using System.Runtime.Intrinsics.X86;
 using System.Text;
+using System.Timers;
 using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace C50_GSat_Basics03
@@ -128,6 +129,17 @@ namespace C50_GSat_Basics03
             //    i++;
             //}
             #endregion
+            #region Question14
+            //Write a do -while loop that prints "Checking book..." exactly 3 times.
+            //int i = 0;
+            //do
+            //{
+            //    Console.WriteLine("Checking book...");
+            //    i++;
+            //}
+            //while (i < 3);
+            #endregion
+
 
         }
     }
